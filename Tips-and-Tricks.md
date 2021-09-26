@@ -97,7 +97,7 @@ which gives
 ```
 
 # Running nvim without loading packer plugins
-Since packer install plugins to a folder which is in your runtime path by default, installed plugins will run even when loading another configuration.
+Since packer installs plugins to a folder which is in your runtime path by default, installed plugins will run even when loading another configuration.
 One way to remedy this is by invoking nvim with the `--clean` flag:
 
 > `--clean`
