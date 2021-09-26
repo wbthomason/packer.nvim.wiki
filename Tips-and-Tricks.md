@@ -95,3 +95,14 @@ which gives
 { { "n", "ac" }, { "n", "ad" }, { "n", "bc" }, { "n", "bd" } }
 { { "n", "ac" }, { "n", "ad" }, { "n", "bc" }, { "n", "bd" }, { "o", "ac" }, { "o", "ad" }, { "o", "bc" }, { "o", "bd" } }
 ```
+
+# Running nvim without loading packer plugins
+Since packer install plugins to a folder which is in your runtime path by default, installed plugins will run even when loading another configuration.
+One way to remedy this is by invoking nvim with the `--clean` flag:
+
+> `--clean`
+> - Skips initializations from files and environment variables.
+> - No 'shada' file is read or written.
+> - Excludes user directories from 'runtimepath'
+
+So if you wanted to run nvim with a minimal vimrc to debug a plugin for example, you would invoke `nvim --clean -u min.vim`
